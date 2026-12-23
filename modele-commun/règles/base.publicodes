@@ -16,7 +16,9 @@ plafond sécurité sociale:
       variations:
         - si: date < 01/2026
           alors: 2821 €/mois
-        - sinon: 3022 €/mois
+        - si: date < 01/2027
+          alors: 3022 €/mois
+        - sinon: 3229 €/mois
 
     cas général:
       titre: PSS
@@ -30,7 +32,9 @@ plafond sécurité sociale:
           alors: 3864 €/mois
         - si: date < 01/2026
           alors: 3925 €/mois
-        - sinon: 4005 €/mois
+        - si: date < 01/2027
+          alors: 4005 €/mois
+        - sinon: 4075 €/mois
 
     cas général . N-1:
       titre: PSS N-1

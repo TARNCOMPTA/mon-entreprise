@@ -221,7 +221,11 @@ indépendant . cotisations et contributions . cotisations . indemnités journali
       valeur:
         variations:
           - si: profession libérale . CNAVPL
-            alors: 0.30%
+            alors:
+              variations:
+                - si: date >= 01/2027
+                  alors: 0.40%
+                - sinon: 0.30%
           - sinon:
               variations:
                 - si: date >= 01/2024
